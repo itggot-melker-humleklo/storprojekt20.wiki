@@ -1,0 +1,1 @@
+Idag har jag skapat ett ER-diagram och är nästan klart med det samt kollat lite på mina slimfiler
