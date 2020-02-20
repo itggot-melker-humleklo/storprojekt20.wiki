@@ -1,0 +1,1 @@
+Idag har jag fixat med routes och länkat ihop några slim filer.
